@@ -147,7 +147,7 @@ $(document).ready(() => {
         };
 
         if (!employeeData.firstName || !employeeData.lastName || !employeeData.department || isNaN(employeeData.salary)) {
-            $("#formAlert").removeClass("d-none").text("⚠️ Please fill in all fields correctly.");
+            $("#formAlert").removeClass("d-none").text("Please fill in all fields correctly.");
             return;
         }
 
@@ -171,7 +171,7 @@ $(document).ready(() => {
                 );
             },
             error: () => {
-                $("#formAlert").removeClass("d-none").text("❌ Failed to save/update employee.");
+                $("#formAlert").removeClass("d-none").text("Failed to save/update employee.");
             }
         });
     });
